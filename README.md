@@ -4,6 +4,10 @@ An Android reminder and tracking app for hormone replacement therapy (HRT).
 
 HRT Buddy keeps the practical parts of an HRT routine in one place: patch changes, progesterone days, daily health check-ins, cycle history, and a quick home-screen widget.
 
+HRT Buddy is a patient-centred tool for tracking hormone replacement therapy and other prescribed regimens. It helps people record doses, symptoms, side effects, appointments, questions, and relevant observations over time, making it easier to identify patterns and prepare for conversations with clinicians.
+
+In the longer term, HRT Buddy will support structured data submission through the XLSForm ecosystem, allowing tracking records to be shared with research, clinical, or service workflows in a consistent format. The same foundation can support data capture for a wide range of medical and prescribed regimens, not only HRT. HRT Buddy is designed to support self-management and communication with healthcare professionals; it does not replace medical advice, diagnosis, or clinical care.
+
 ## Features
 
 - Configure cycle length and current cycle day
